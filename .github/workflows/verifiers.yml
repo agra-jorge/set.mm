@@ -1,5 +1,13 @@
 name: verifiers
-on: [push, pull_request, workflow_dispatch]
+on:
+  # Nothing here reads databases/; verify-contrib.yml checks it.
+  push:
+    paths-ignore:
+      - databases/**
+  pull_request:
+    paths-ignore:
+      - databases/**
+  workflow_dispatch:
 
 # Run many verifiers on metamath files.
 # We *primarily* check set.mm and iset.mm, but we also run some checks on

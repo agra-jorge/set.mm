@@ -4,6 +4,8 @@ name: Verify contrib
 # contrib file cannot block it.
 on:
   push:
+    branches:
+      - mmxed/develop
     paths:
       - databases/**
       - .github/workflows/verify-contrib.yml
