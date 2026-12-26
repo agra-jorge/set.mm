@@ -16073,9 +16073,26 @@ $)
     ccnv coeq1 sylan9req ) BDZABEZCFABGZHZTBPZEZCUCESABUCEZEZAIUAHZEUDUBSUEUGAB
     JKUDUFABUCLMAUANOTCUCQR $.
 
+  $( A subset of a single-rooted class is single-rooted.  (Contributed by AV,
+     20-Nov-2020.)  Remove requirement that ` A ` be a function.  (Revised by
+     Eric Schmidt, 23-Dec-2026.) $)
+  funcnvss $p |- ( ( Fun `' A /\ B C_ A ) -> Fun `' B ) $=
+    ( wss ccnv wfun wi cnvss funss syl impcom ) BACZADZEZBDZEZKNLCMOFBAGNLHIJ
+    $.
+
   $( A subset of an injective function is injective.  (Contributed by AV,
-     20-Nov-2020.) $)
-  f1ssf1 $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
+     20-Nov-2020.)  (Revised by AV, 24-Dec-2026.) $)
+  f1ssf1 $p |- ( ( F : A -1-1-> B /\ G C_ F ) -> G : dom G -1-1-> B ) $=
+    ( wf1 wss wa cdm wf ccnv wfun f1fun funss mpan9 crn fdmrn rnss df-f1 adantr
+    frn sylbi sylan9ssr anim1ci ffrnb sylibr ex biimtrid simprbi funcnvss sylan
+    mpd sylanbrc ) ABCEZDCFZGZDHZBDIZDJKZUPBDEUODKZUQUMCKUNUSABCLDCMNUSUPDOZDIZ
+    UOUQDPUOVAUQUOVAGVAUTBFZGUQUOVBVAUNUMUTCOZBDCQUMABCIZCJKZGVCBFZABCRZVDVFVEA
+    BCTSUAUBUCUPBDUDUEUFUGUKUMVEUNURUMVDVEVGUHCDUIUJUPBDRUL $.
+
+  $( Obsolete version of ~ funcnvss and ~ f1ssf1 as of 24-Dec-2026.
+     (Contributed by AV, 20-Nov-2020.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  f1ssf1OLD $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
     ( wfun ccnv wss wi cdm cres funssres funres11 cnveq funeqd imbitrrid eqcoms
     wa wceq syl ex com23 3imp ) ACZADCZBAEZBDZCZUAUCUBUEUAUCUBUEFZUAUCOABGZHZBP
     UFABIUFBUHUBUEBUHPZUHDZCUGAJUIUDUJBUHKLMNQRST $.
@@ -16116,19 +16133,21 @@ $)
 
   $( A restriction of the identity relation is a one-to-one onto function.
      (Contributed by NM, 30-Apr-1998.)  (Proof shortened by Andrew Salmon,
-     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.) $)
+     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.)  Restore
+     previous version that no longer needs ~ ax-12 .  (Revised by Eric Schmidt,
+     26-Dec-2026.) $)
   f1oi $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
-    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
-    AQAATRS $.
+    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
+    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
   $( $j usage 'f1oi' avoids 'ax-12'; $)
 
-  $( Obsolete version of ~ f1oi as of 10-Feb-2026.  (Contributed by NM,
+  $( Obsolete version of ~ f1oi as of 26-Dec-2026.  (Contributed by NM,
      30-Apr-1998.)  (Proof modification is discouraged.)
      (New usage is discouraged.) $)
   f1oiOLD $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
-    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
+    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
+    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
+    AQAATRS $.
 
   $( The identity relation is a one-to-one onto function on the universe.
      (Contributed by NM, 16-May-2004.) $)
