@@ -33,9 +33,10 @@ $[ contrib/lie-algebras/alternating-consequences.mm $]
 
 ## Licence
 
-The root `LICENSE` (CC0 1.0) covers set.mm. It does not cover a contrib file that
-states its own licence in its opening comment: MMXed milestones are shared under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the
+Files here are licensed under CC BY 4.0, the licence in the root
+[`LICENSE`](../../../LICENSE), unless a file says otherwise in its opening comment.
+That `LICENSE` does not cover set.mm or the rest of the repository, which stay under
+the licences of [metamath/set.mm](https://github.com/metamath/set.mm). Keep the
 `Contributed by` tags. The [MMXed licence page](https://mmxed.com/pages/collab/license.md)
 says how to give credit and which parts are CC0.
 
