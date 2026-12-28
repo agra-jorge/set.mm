@@ -114,7 +114,7 @@ $)
                     -> ( 1 - ( 1 / ( 1 - A ) ) ) = ( A / ( A - 1 ) ) ) $=
     ( cc wcel c1 wne wa cmin cdiv cmul 1cnd simpl subcld simpr subne0d divcan4d
     co necomd oveq1d cneg eqtrd eqcomd mulcld divsubdird mullidd adantr negsubd
-    negcl mvlladdcd divneg2d divnegd negsubdi2d oveq2d 3eqtr3d 3eqtr2d ) ABCZAD
+    negcl raddrotrd divneg2d divnegd negsubdi2d oveq2d 3eqtr3d 3eqtr2d ) ABCZAD
     EZFZDDDAGPZHPZGPDURIPZURHPZUSGPUTDGPZURHPZAADGPZHPZUQDVAUSGUQVADUQDURUQJZUQ
     DAVFUOUPKZLZUQDAVFVGUQADUOUPMQNZOUARUQUTDURUQDURVFVHUBVFVHVIUCUQVCASZURHPZV
     EUQVBVJURHUQVBURDGPVJUQUTURDGUQURVHUDRUQDVJURVFUOVJBCUPAUGUEUQDAVFVGUFUHTRU

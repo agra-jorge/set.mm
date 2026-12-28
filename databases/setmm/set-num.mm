@@ -7893,28 +7893,6 @@ $)
   $}
 
   ${
-    lsubrotld.a $e |- ( ph -> A e. CC ) $.
-    lsubrotld.b $e |- ( ph -> B e. CC ) $.
-    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
-    $( Rotate the variables left in an equation with subtraction on the left,
-       converting it into an addition.  (Contributed by SN, 21-Aug-2024.)
-       Proof shortened by TA, 18-Dec-2026) $)
-    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
-      ( cmin co wceq caddc cc subcld eqeltrrd subaddd mpbid ) ABCHIZDJCDKIBJGAB
-      CDEFAQDLGABCEFMNOP $.
-  $}
-
-  ${
-    rsubrotld.b $e |- ( ph -> B e. CC ) $.
-    rsubrotld.c $e |- ( ph -> C e. CC ) $.
-    rsubrotld.1 $e |- ( ph -> A = ( B - C ) ) $.
-    $( Rotate the variables left in an equation with subtraction on the right,
-       converting it into an addition.  (Contributed by SN, 4-Jul-2025.) $)
-    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
-      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
-  $}
-
-  ${
     subeqxfrd.a $e |- ( ph -> A e. CC ) $.
     subeqxfrd.b $e |- ( ph -> B e. CC ) $.
     subeqxfrd.c $e |- ( ph -> C e. CC ) $.
@@ -7946,7 +7924,7 @@ $)
        converting it into a subtraction.  Version of ~ mvlladdd with a commuted
        consequent, and of ~ mvrladdd with a commuted hypothesis.  (Contributed
        by SN, 21-Aug-2024.) $)
-    mvlladdcd $p |- ( ph -> ( C - A ) = B ) $=
+    raddrotrd $p |- ( ph -> ( C - A ) = B ) $=
       ( cmin co mvlladdd eqcomd ) ACDBHIABCDEFGJK $.
   $}
 
@@ -7966,6 +7944,18 @@ $)
   $}
 
   ${
+    lsubrotld.a $e |- ( ph -> A e. CC ) $.
+    lsubrotld.b $e |- ( ph -> B e. CC ) $.
+    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
+    $( Rotate the variables left in an equation with subtraction on the left,
+       converting it into an addition.  (Contributed by SN, 21-Aug-2024.)
+       Proof shortened by TA, 18-Dec-2026) $)
+    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
+      ( cmin co wceq caddc cc subcld eqeltrrd subaddd mpbid ) ABCHIZDJCDKIBJGAB
+      CDEFAQDLGABCEFMNOP $.
+  $}
+
+  ${
     mvrrsubd.a $e |- ( ph -> B e. CC ) $.
     mvrrsubd.b $e |- ( ph -> C e. CC ) $.
     mvrrsubd.1 $e |- ( ph -> A = ( B - C ) ) $.
@@ -7974,6 +7964,11 @@ $)
     mvrrsubd $p |- ( ph -> ( A + C ) = B ) $=
       ( caddc co cmin cc subcld eqeltrd addcld pncand eqtrd subcan2d ) ABDHIZCD
       ABDABCDJIZKGACDEFLMZFNEFARDJIBSABDTFOGPQ $.
+
+    $( Rotate the variables left in an equation with subtraction on the right,
+       converting it into an addition.  (Contributed by SN, 4-Jul-2025.) $)
+    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
+      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
   $}
 
   ${
@@ -29801,17 +29796,18 @@ $)
       mpbid subcld rpcnne0 divmul3 syl3anc oveq2 eqcoms moddiffl eqeq1d 3bitr2d
       wne eqtrd wi clt nn0ge0 rpregt0 divge0 syl2an rpre rpne0 redivcld 0z flge
       sylancl breq2 syl5ibcom sylbid elnn0z sylanbrc rspcedvdw nn0z modmuladdim
-      jca imp r19.29a ex ) AFGZDUAGZHZADUBIZBJZACUOZDUCIZBUDIZJZCFUEZXFXHHZAEUO
-      ZDUCIZBUDIZJZXMEKXNXOKGZHZXRHZXLXRCXOFCEUFZXKXQAYBXJXPBUDXIXODUCUGUHUIYAX
-      SLXOMNZXOFGXTXSXRXNXSUJOXTXRYCXTXRADPIZUKULZXOJZYCXTXRABUPIZXPJZYGDPIZXOJ
-      ZYFXTXRXQAJYHAXQUMXTABXPXFAQGZXHXSXDYKXEAUNZORXNBQGZXSXNXGQGZYMXFYNXHXFXG
-      XDASGZXEXGSGAUQZADURUSUTOXHYNYMVAXFXGBQVBTVHZOXTXODXSXOQGZXNXOVCTZXFDQGZX
-      HXSXEYTXDDVDTRVEVFVGXTYGQGZYRYTDLVRZHZYJYHVAXNUUAXSXNABXDYKXEXHYLRYQVIOYS
-      XFUUCXHXSXEUUCXDDVJTRYGXODVKVLXTYIYEXOXTYIAXGUPIZDPIZYEXNYIUUEJZXSXHUUFXF
-      UUFBXGBXGJYGUUDDPBXGAUPVMUHVNTOXFUUEYEJZXHXSXDYOXEUUGYPADVOUSRVSVPVQXFYFY
-      CVTXHXSXFLYEMNZYFYCXFLYDMNZUUHXDYOLAMNZHDSGZLDWANHUUIXEXDYOUUJYPAWBWTDWCA
-      DWDWEXFYDSGLKGUUIUUHVAXFADXDYOXEYPOXEUUKXDDWFTXEUUBXDDWGTWHWIYDLWJWKVHYEX
-      OLMWLWMRWNXAXOWOWPXTXRUJWQXFXHXREKUEZXDAKGXEXHUULVTAWRABEDWSUSXAXBXC $.
+      jca imp rexlimddv2 ex ) AFGZDUAGZHZADUBIZBJZACUOZDUCIZBUDIZJZCFUEZXFXHHZA
+      EUOZDUCIZBUDIZJZXMEKXNXOKGZHZXRHZXLXRCXOFCEUFZXKXQAYBXJXPBUDXIXODUCUGUHUI
+      YAXSLXOMNZXOFGXTXSXRXNXSUJOXTXRYCXTXRADPIZUKULZXOJZYCXTXRABUPIZXPJZYGDPIZ
+      XOJZYFXTXRXQAJYHAXQUMXTABXPXFAQGZXHXSXDYKXEAUNZORXNBQGZXSXNXGQGZYMXFYNXHX
+      FXGXDASGZXEXGSGAUQZADURUSUTOXHYNYMVAXFXGBQVBTVHZOXTXODXSXOQGZXNXOVCTZXFDQ
+      GZXHXSXEYTXDDVDTRVEVFVGXTYGQGZYRYTDLVRZHZYJYHVAXNUUAXSXNABXDYKXEXHYLRYQVI
+      OYSXFUUCXHXSXEUUCXDDVJTRYGXODVKVLXTYIYEXOXTYIAXGUPIZDPIZYEXNYIUUEJZXSXHUU
+      FXFUUFBXGBXGJYGUUDDPBXGAUPVMUHVNTOXFUUEYEJZXHXSXDYOXEUUGYPADVOUSRVSVPVQXF
+      YFYCVTXHXSXFLYEMNZYFYCXFLYDMNZUUHXDYOLAMNZHDSGZLDWANHUUIXEXDYOUUJYPAWBWTD
+      WCADWDWEXFYDSGLKGUUIUUHVAXFADXDYOXEYPOXEUUKXDDWFTXEUUBXDDWGTWHWIYDLWJWKVH
+      YEXOLMWLWMRWNXAXOWOWPXTXRUJWQXFXHXREKUEZXDAKGXEXHUULVTAWRABEDWSUSXAXBXC
+      $.
   $}
 
   $( The negation of a number modulo a positive number is equal to the

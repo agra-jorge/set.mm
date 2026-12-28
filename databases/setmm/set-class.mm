@@ -4506,13 +4506,12 @@ $)
 
   ${
     $d ch x $.  $d ph x $.
-    r19.29a.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
-    r19.29a.2 $e |- ( ph -> E. x e. A ps ) $.
-    $( Restricted existential elimination rule of natural deduction.  TODO:
-       change label to "rexlimddv2".  (Contributed by Thierry Arnoux,
-       22-Nov-2017.)  Reduce axiom usage.  (Revised by Wolf Lammen,
-       17-Jun-2023.) $)
-    r19.29a $p |- ( ph -> ch ) $=
+    rexlimddv2.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
+    rexlimddv2.2 $e |- ( ph -> E. x e. A ps ) $.
+    $( Restricted existential elimination rule of natural deduction.
+       (Contributed by Thierry Arnoux, 22-Nov-2017.)  Reduce axiom usage.
+       (Revised by Wolf Lammen, 17-Jun-2023.) $)
+    rexlimddv2 $p |- ( ph -> ch ) $=
       ( wrex rexlimdva2 mpd ) ABDEHCGABCDEFIJ $.
   $}
 
@@ -5517,26 +5516,28 @@ $)
   $}
 
   ${
-    r19.29af2.p $e |- F/ x ph $.
-    r19.29af2.c $e |- F/ x ch $.
-    r19.29af2.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
-    r19.29af2.2 $e |- ( ph -> E. x e. A ps ) $.
-    $( A commonly used pattern based on ~ r19.29 .  (Contributed by Thierry
-       Arnoux, 17-Dec-2017.)  (Proof shortened by OpenAI, 25-Mar-2020.) $)
-    r19.29af2 $p |- ( ph -> ch ) $=
+    rexlimddv2f2.p $e |- F/ x ph $.
+    rexlimddv2f2.c $e |- F/ x ch $.
+    rexlimddv2f2.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
+    rexlimddv2f2.2 $e |- ( ph -> E. x e. A ps ) $.
+    $( Restricted existential elimination rule of natural deduction.  See
+       ~ rexlimddv2 for a variant when ` x ` is disjoint from ` ph ` and
+       ` ch ` .  (Contributed by Thierry Arnoux, 17-Dec-2017.)  (Proof
+       shortened by OpenAI, 25-Mar-2020.) $)
+    rexlimddv2f2 $p |- ( ph -> ch ) $=
       ( wrex cv wcel exp31 rexlimd mpd ) ABDEJCIABCDEFGADKELBCHMNO $.
   $}
 
   ${
     $d x ch $.
-    r19.29af.0 $e |- F/ x ph $.
-    r19.29af.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
-    r19.29af.2 $e |- ( ph -> E. x e. A ps ) $.
-    $( A commonly used pattern based on ~ r19.29 .  See ~ r19.29a , ~ r19.29an
-       for a variant when ` x ` is disjoint from ` ph ` .  (Contributed by
-       Thierry Arnoux, 29-Nov-2017.) $)
-    r19.29af $p |- ( ph -> ch ) $=
-      ( nfv r19.29af2 ) ABCDEFCDIGHJ $.
+    rexlimddv2f.0 $e |- F/ x ph $.
+    rexlimddv2f.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
+    rexlimddv2f.2 $e |- ( ph -> E. x e. A ps ) $.
+    $( Restricted existential elimination rule of natural deduction.  See
+       ~ rexlimddv2 for a variant when ` x ` is disjoint from ` ph ` .
+       (Contributed by Thierry Arnoux, 29-Nov-2017.) $)
+    rexlimddv2f $p |- ( ph -> ch ) $=
+      ( nfv rexlimddv2f2 ) ABCDEFCDIGHJ $.
   $}
 
   ${
